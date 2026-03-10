@@ -1,0 +1,39 @@
+body {
+    font: normal 15pt Arial;
+    transition: background 1.5s ease-in-out;
+}
+
+header {
+    color: white;
+    text-align: center;
+}
+
+section {
+    background-color:white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.363);
+    transition: box-shadow 1s ease;
+}
+
+footer {
+    color: white;
+    text-align: center;
+    font-style: italic;
+}
+
+#foto img{
+    width: 250px; /*define a largura da imagem*/
+    height: 250px; /*define a altura da imagem*/
+    border-radius: 50%; /*deixa a imagem redonda*/
+    object-fit: cover; /*garante que a imagem preencha o espaço definido, cortando as partes que ultrapassarem*/
+    box-shadow: 5px 5px 8px gray;
+}
+
+div {
+    text-align: center;
+    padding: 8px;
+}
+
